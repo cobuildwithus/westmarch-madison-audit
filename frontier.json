@@ -1,0 +1,12 @@
+{
+  "slug": "madison-audit",
+  "nodeId": "madison-audit",
+  "title": "Madison spending audit",
+  "shortLabel": "Madison audit",
+  "question": "Where does Madison's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-madison-audit",
+  "benchmarkToolsSha": null
+}
